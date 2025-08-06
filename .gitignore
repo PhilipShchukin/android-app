@@ -1,0 +1,24 @@
+# Стандартные игнорируемые файлы для Android
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+local.properties
+captures/
+.externalNativeBuild
+.cxx/
+
+# Файлы окружения (можно закоммитить .env.example)
+.env
+.env.local
+
+# Системные файлы
+.DS_Store
+*.swp
+*.bak
+*.tmp
+
+# Логи и отладочные файлы
+*.log
+*.tlog
